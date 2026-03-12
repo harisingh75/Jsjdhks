@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nandni Dairy Industry - Pure Dairy, Pure Delight | Janakpur, Nepal</title>
+    <meta name="description" content="Nandni Dairy Industry - Premium dairy products and traditional sweets in Janakpur, Nepal. Farm fresh milk, famous samosas, and authentic Nepalese sweets since 2017.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6.5 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        /* CSS Custom Properties */
+        :root {
+            --primary-red: #B91C1C;
+            --gold-accent: #D97706;
+            --dark-red: #991B1B;
+            --light-red: #FEF2F2;
+            --cream: #FFFBEB;
+            --dark-gray: #374151;
+            --medium-gray: #6B7280;
+            --light-gray: #F9FAFB;
+            --white: #FFFFFF;
+            --black: #111827;
+            
+            /* Typography */
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Lora', serif;
+            --font-ui: 'Poppins', sans-serif;
+            
+            /* Shadows */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            line-height: 1.7;
+            color: var(--dark-gray);
+            overflow-x: hidden;
+        }
+        
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease-out;
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            line-height: 1.2;
+            color: var(--black);
+        }
+        
+        .section-label {
+            font-family: var(--font-ui);
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--primary-red);
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.875rem 1.5rem;
+            font-family: var(--font-ui);
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+        
+        .btn-primary {
+            background: var(--gold-accent);
+            color: var(--white);
+            border-color: var(--gold-accent);
+        }
+        
+        .btn-primary:hover {
+            background: #B45309;
+            border-color: #B45309;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+        
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary-red);
+        }
+        
+        .btn-secondary {
+            background: var(--primary-red);
+            color: var(--white);
+            border-color: var(--primary-red);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--dark-red);
+            border-color: var(--dark-red);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(185, 28, 28, 0.1);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--primary-red);
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            font-size: 1.5rem;
+        }
+        
+        .logo-image {
+            height: 45px;
+            width: auto;
+            object-fit: contain;
+        }
+        
+        .footer-logo-image {
+            height: 50px;
+            width: auto;
+            object-fit: contain;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .nav-link {
+            font-family: var(--font-ui);
+            font-weight: 500;
+            color: var(--dark-gray);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--primary-red);
+        }
+        
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--primary-red);
+        }
+        
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            padding: 0.25rem;
+        }
+        
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary-red);
+            margin: 2px 0;
+            transition: 0.3s;
+        }
+        
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(-45deg) translate(-5px, 6px);
+        }
+        
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(45deg) translate(-5px, -6px);
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary-red), var(--dark-red));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+            padding: 6rem 1rem 4rem;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            opacity: 0.3;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 2rem 1rem;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-family: var(--font-ui);
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        .hero h1 {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+        
+        .hero-subtitle {
+            font-size: clamp(1rem, 3vw, 1.25rem);
+            opacity: 0.9;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .hero-stat {
+            font-family: var(--font-ui);
+            font-size: 0.875rem;
+            font-weight: 500;
+            opacity: 0.9;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .wave-shape {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 60px;
+            background: var(--white);
+            clip-path: polygon(0 40%, 100% 0%, 100% 100%, 0% 100%);
+        }
+        
+        /* About Section */
+        .about {
+            padding: 6rem 0;
+            background: var(--light-gray);
+        }
+        
+        .about-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 3rem;
+        }
+        
+        .about h2 {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            margin-bottom: 2rem;
+        }
+        
+        .about-text {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            margin-bottom: 3rem;
+            text-align: justify;
+        }
+        
+        .highlight-boxes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .highlight-box {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .highlight-box:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .highlight-box i {
+            font-size: 2.5rem;
+            color: var(--primary-red);
+            margin-bottom: 1rem;
+        }
+        
+        .highlight-box h3 {
+            font-family: var(--font-ui);
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--black);
+        }
+        
+        /* Products Section */
+        .products {
+            padding: 6rem 0;
+            background: var(--white);
+        }
+        
+        .products-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .products h2 {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            margin-bottom: 2rem;
+        }
+        
+        .product-filters {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .filter-tab {
+            font-family: var(--font-ui);
+            font-weight: 500;
+            padding: 0.75rem 1.5rem;
+            background: var(--light-gray);
+            color: var(--dark-gray);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .filter-tab.active,
+        .filter-tab:hover {
+            background: var(--primary-red);
+            color: var(--white);
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .product-card {
+            background: var(--white);
+            border: 1px solid #E5E7EB;
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-red);
+        }
+        
+        .product-card.hidden {
+            display: none;
+        }
+        
+        .product-name {
+            font-family: var(--font-ui);
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--black);
+        }
+        
+        .product-size {
+            font-size: 0.875rem;
+            color: var(--medium-gray);
+            margin-bottom: 0.5rem;
+        }
+        
+        .product-price {
+            font-family: var(--font-ui);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary-red);
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: var(--gold-accent);
+            color: var(--white);
+            padding: 0.25rem 0.5rem;
+            border-radius: 15px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        
+        /* Gallery Section */
+        .gallery {
+            padding: 6rem 0;
+            background: var(--dark-red);
+            color: var(--white);
+        }
+        
+        .gallery-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .gallery h2 {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            color: var(--white);
+            margin-bottom: 1rem;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(3, 200px);
+            gap: 1rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .gallery-item:nth-child(1) {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+        
+        .gallery-image {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, var(--gold-accent), #F59E0B);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            position: relative;
+            object-fit: cover;
+        }
+        
+        .gallery-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .gallery-title {
+            font-family: var(--font-ui);
+            font-weight: 600;
+            text-align: center;
+            color: var(--white);
+        }
+        
+        /* Reviews Section */
+        .reviews {
+            padding: 6rem 0;
+            background: var(--light-gray);
+        }
+        
+        .reviews-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .reviews h2 {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            margin-bottom: 1rem;
+        }
+        
+        .overall-rating {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            font-family: var(--font-ui);
+            font-size: 1.125rem;
+        }
+        
+        .rating-stars {
+            color: #F59E0B;
+            font-size: 1.5rem;
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .review-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+            position: relative;
+        }
+        
+        .quote-mark {
+            font-size: 3rem;
+            color: var(--primary-red);
+            opacity: 0.3;
+            position: absolute;
+            top: 1rem;
+            left: 1.5rem;
+            font-family: Georgia, serif;
+        }
+        
+        .review-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            padding-left: 2rem;
+            line-height: 1.7;
+        }
+        
+        .reviewer {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding-left: 2rem;
+        }
+        
+        .reviewer-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--primary-red);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-ui);
+            font-weight: 600;
+        }
+        
+        .reviewer-info {
+            flex: 1;
+        }
+        
+        .reviewer-name {
+            font-family: var(--font-ui);
+            font-weight: 600;
+            color: var(--black);
+            margin-bottom: 0.25rem;
+        }
+        
+        .reviewer-meta {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+            color: var(--medium-gray);
+        }
+        
+        .review-rating {
+            color: #F59E0B;
+        }
+        
+        /* Hours Section */
+        .hours {
+            padding: 6rem 0;
+            background: var(--white);
+        }
+        
+        .hours-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .hours h2 {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            margin-bottom: 1rem;
+        }
+        
+        .hours-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hours-card {
+            background: var(--light-gray);
+            padding: 2.5rem;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .hours-card:hover {
+            border-color: var(--primary-red);
+            transform: translateY(-5px);
+        }
+        
+        .hours-icon {
+            font-size: 3rem;
+            color: var(--primary-red);
+            margin-bottom: 1rem;
+        }
+        
+        .hours-title {
+            font-family: var(--font-ui);
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .hours-time {
+            font-family: var(--font-ui);
+            font-size: 1.125rem;
+            font-weight: 500;
+            color: var(--primary-red);
+            margin-bottom: 0.5rem;
+        }
+        
+        .hours-days {
+            font-size: 0.875rem;
+            color: var(--medium-gray);
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 6rem 0;
+            background: var(--light-red);
+        }
+        
+        .contact-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .contact h2 {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            margin-bottom: 1rem;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+        
+        .contact-info {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .contact-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .contact-btn {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem 1.5rem;
+            background: var(--primary-red);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 10px;
+            font-family: var(--font-ui);
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-btn:hover {
+            background: var(--dark-red);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .contact-btn i {
+            font-size: 1.25rem;
+        }
+        
+        .contact-details {
+            border-top: 1px solid #E5E7EB;
+            padding-top: 2rem;
+        }
+        
+        .contact-detail {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            font-family: var(--font-ui);
+        }
+        
+        .contact-detail i {
+            color: var(--primary-red);
+            width: 20px;
+            margin-top: 0.25rem;
+        }
+        
+        .contact-form {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-label {
+            display: block;
+            font-family: var(--font-ui);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--black);
+        }
+        
+        .required {
+            color: var(--primary-red);
+        }
+        
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 2px solid #E5E7EB;
+            border-radius: 8px;
+            font-family: var(--font-ui);
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary-red);
+        }
+        
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .success-message {
+            display: none;
+            background: #10B981;
+            color: var(--white);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            font-family: var(--font-ui);
+            text-align: center;
+        }
+        
+        .success-message.show {
+            display: block;
+        }
+        
+        /* Map Section */
+        .map {
+            padding: 6rem 0;
+            background: var(--white);
+        }
+        
+        .map-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .map-info h2 {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            margin-bottom: 1rem;
+        }
+        
+        .map-text {
+            font-size: 1.125rem;
+            margin-bottom: 2rem;
+            color: var(--medium-gray);
+        }
+        
+        .map-embed {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .map-embed iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+        }
+        
+        /* Footer */
+        .footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 4rem 0 2rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-brand {
+            grid-column: span 1;
+        }
+        
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-tagline {
+            color: var(--gold-accent);
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+        
+        .footer-text {
+            font-size: 0.875rem;
+            line-height: 1.6;
+            opacity: 0.8;
+        }
+        
+        .footer-section h3 {
+            font-family: var(--font-ui);
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 0.875rem;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--gold-accent);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        
+        .footer-copyright {
+            font-size: 0.875rem;
+            opacity: 0.7;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-link:hover {
+            background: var(--gold-accent);
+            transform: translateY(-2px);
+        }
+        
+        /* Mobile Styles */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 70px);
+                background: rgba(255, 255, 255, 0.98);
+                backdrop-filter: blur(10px);
+                flex-direction: column;
+                justify-content: flex-start;
+                padding-top: 2rem;
+                transition: left 0.3s ease;
+            }
+            
+            .nav-links.active {
+                left: 0;
+            }
+            
+            .hamburger {
+                display: flex;
+            }
+            
+            .contact-grid,
+            .map-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .footer-brand {
+                grid-column: span 2;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: repeat(auto-fill, 150px);
+            }
+            
+            .gallery-item:nth-child(1) {
+                grid-column: span 2;
+                grid-row: span 2;
+            }
+            
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-stats {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-brand {
+                grid-column: span 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="https://i.ibb.co/LDcH5Mgx/1773182040344.jpg" alt="Nandni Dairy Logo" class="logo-image">
+                <span>Nandni Dairy Industry</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#hours" class="nav-link">Hours</a></li>
+                <li><a href="#contact" class="btn btn-primary">Contact Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">Est. 2017 · Janakpur, Nepal</div>
+            <h1>Pure Dairy, Pure Delight</h1>
+            <p class="hero-subtitle">From the heart of Nandni Gai Farm to your table — traditional sweets & fresh dairy products.</p>
+            <div class="hero-stats">
+                <span class="hero-stat">Since 2012</span>
+                <span class="hero-stat">4.4⭐ (135 Reviews)</span>
+                <span class="hero-stat">25+ Products</span>
+            </div>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">View Our Products</a>
+                <a href="#contact" class="btn btn-outline">Contact Us</a>
+            </div>
+        </div>
+        <div class="wave-shape"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about reveal" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="section-label">Our Story</div>
+                <h2>From One Cow to an Industry</h2>
+                <p class="about-text">Nandni Dairy Industry is established and run by a group of young and enthusiastic people working in dairy farming and the agri-sector. Nandni was named after the first cow of Nandni Gai Farm 'Nandni'. The group started their agri-sector work with this single cow Nandni back in 2012 AD which led them to establish this Nandni Dairy in 2017. This dairy has a large number of products including traditional and modern sweets enriched with the goodness of pure milk produced in Nandni Gai Farm and farmers associated with the dairy of nearby villages. Currently Nandni Dairy is producing the famous Nandni brand cup Yoghurt, Rawadi, Rasmalai, Rasbhari, and the most recommended sweets by consumers 'Peda' including Nandni brand Ghee and famous Kalakand.</p>
+            </div>
+            <div class="highlight-boxes">
+                <div class="highlight-box">
+                    <i class="fa-solid fa-cow"></i>
+                    <h3>Farm Fresh Milk</h3>
+                </div>
+                <div class="highlight-box">
+                    <i class="fa-solid fa-cake-candles"></i>
+                    <h3>25+ Products</h3>
+                </div>
+                <div class="highlight-box">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <h3>Free Delivery</h3>
+                </div>
+                <div class="highlight-box">
+                    <i class="fa-solid fa-leaf"></i>
+                    <h3>100% Vegetarian</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products reveal" id="products">
+        <div class="container">
+            <div class="products-header">
+                <div class="section-label">What We Offer</div>
+                <h2>Our Premium Products</h2>
+            </div>
+            <div class="product-filters">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="dairy">Dairy Essentials</button>
+                <button class="filter-tab" data-filter="sweets">Sweets</button>
+                <button class="filter-tab" data-filter="snacks">Snacks</button>
+            </div>
+            <div class="products-grid">
+                <!-- Dairy Essentials -->
+                <div class="product-card" data-category="dairy">
+                    <h3 class="product-name">Milk</h3>
+                    <p class="product-size">Per Liter</p>
+                    <p class="product-price">Rs. 90</p>
+                </div>
+                <div class="product-card" data-category="dairy">
+                    <h3 class="product-name">Nandni Cup Curd</h3>
+                    <p class="product-size">500 ml</p>
+                    <p class="product-price">Rs. 70</p>
+                </div>
+                <div class="product-card" data-category="dairy">
+                    <h3 class="product-name">Nandni Cup Curd</h3>
+                    <p class="product-size">1000 ml</p>
+                    <p class="product-price">Rs. 130</p>
+                </div>
+                <div class="product-card" data-category="dairy">
+                    <h3 class="product-name">Curd in Clay Pot</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 160</p>
+                </div>
+                <div class="product-card" data-category="dairy">
+                    <h3 class="product-name">Ghee</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 1200</p>
+                </div>
+                <div class="product-card" data-category="dairy">
+                    <h3 class="product-name">Paneer (Cottage Cheese)</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 700</p>
+                </div>
+                <div class="product-card" data-category="dairy">
+                    <h3 class="product-name">Rabri</h3>
+                    <p class="product-size">Per Cup</p>
+                    <p class="product-price">Rs. 80</p>
+                </div>
+                <div class="product-card" data-category="dairy">
+                    <h3 class="product-name">Lassi</h3>
+                    <p class="product-size">Per Glass</p>
+                    <p class="product-price">Rs. 70</p>
+                </div>
+                <div class="product-card" data-category="dairy">
+                    <h3 class="product-name">Khua (Mawa)</h3>
+                    <p class="product-size">Half Kg</p>
+                    <p class="product-price">Rs. 500</p>
+                </div>
+
+                <!-- Traditional Sweets -->
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Rasbari (Soft Rasgulla)</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 500</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Dry Rasbari</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 550</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Matka Rasmalai</h3>
+                    <p class="product-size">Per Cup</p>
+                    <p class="product-price">Rs. 80</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Cream Chop / Cream Sweet</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 800</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Chhena Toast</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 600</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Lalmohan (Gulab Jamun)</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 550</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Kala Jamun</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 600</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Kalakand</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 800</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <span class="product-badge">Most Recommended</span>
+                    <h3 class="product-name">Peda</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 800</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Mungwa Laddu</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 350</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Mungwa Laddu (in Ghee)</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 600</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Milk Cake</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 800</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Barfi</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 800</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Amrit Jalebi</h3>
+                    <p class="product-size">Per Kg</p>
+                    <p class="product-price">Rs. 600</p>
+                </div>
+                <div class="product-card" data-category="sweets">
+                    <h3 class="product-name">Khua Cake</h3>
+                    <p class="product-size">Half Kg</p>
+                    <p class="product-price">Rs. 500</p>
+                </div>
+
+                <!-- Snacks -->
+                <div class="product-card" data-category="snacks">
+                    <span class="product-badge">Famous</span>
+                    <h3 class="product-name">Paneer Samosa</h3>
+                    <p class="product-size">Per Piece</p>
+                    <p class="product-price">Rs. 25</p>
+                </div>
+                <div class="product-card" data-category="snacks">
+                    <h3 class="product-name">Pirukiya (Guhiya)</h3>
+                    <p class="product-size">Per Piece</p>
+                    <p class="product-price">Rs. 50</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery reveal" id="gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <div class="section-label" style="color: var(--gold-accent);">Visual Feast</div>
+                <h2>Our Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://i.ibb.co/YFvZcSTv/IMG-20260311-065416.jpg" alt="Store Exterior">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Store Exterior</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://i.ibb.co/vgRv8k9/IMG-20260311-065432.jpg" alt="Fresh Dairy Products">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Fresh Dairy Products</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://i.ibb.co/xKzTQvCv/1773182040174.jpg" alt="Traditional Sweets">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Traditional Sweets</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://i.ibb.co/JjnY7NFZ/1773182040322.jpg" alt="Peda & Sweets">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Peda & Sweets</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://i.ibb.co/bgkFSJQc/1773182040278.jpg" alt="Specialty Items">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Specialty Items</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://i.ibb.co/MyrB26pc/1773182040201.jpg" alt="Samosa & Snacks">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Samosa & Snacks</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://i.ibb.co/0yMdk6ZN/1773182040355.jpg" alt="Ghee & Dairy">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Ghee & Dairy</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://i.ibb.co/WpYbNvhX/1773182040223.jpg" alt="Assorted Sweets">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Assorted Sweets</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="https://i.ibb.co/Q7bLgWS5/1773182040164.jpg" alt="Nandni Dairy Products">
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3 class="gallery-title">Nandni Dairy Products</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews reveal" id="reviews">
+        <div class="container">
+            <div class="reviews-header">
+                <div class="section-label">Testimonials</div>
+                <h2>Customer Reviews</h2>
+                <div class="overall-rating">
+                    <span class="rating-stars">⭐⭐⭐⭐⭐</span>
+                    <span>4.4 based on 135 Google Reviews</span>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">Nandni Dairy Industry is a really good spot, especially considering its location. It's impressive to find such tasty sweets, delicious treats, and authentic Indian food here. A nice place to enjoy quality food and flavors.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">S</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Sameer Dhakal</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★★</span>
+                                <span>·</span>
+                                <span>6 months ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">This is a really nice dairy farm. It supplies all the milk products like paneer, curd, ghee etc. It also serves sweets and snack items. It provides takeaway and dining system both. I loved this place.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">N</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Nancy Jha</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★★</span>
+                                <span>·</span>
+                                <span>2 years ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">Searching for best samosa in the city? No doubt, this place is just for you. Pure sweets and best quality of dairy items are available here. They offer free home delivery for parties, BHOJ and other gatherings.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">A</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Amit Yadav</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★★</span>
+                                <span>·</span>
+                                <span>3 years ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">Free from the city crowd. Delicious snacks. Authentic taste. Affordable price.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">R</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Er. Rambinay Pd. Yadav</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★★</span>
+                                <span>·</span>
+                                <span>A year ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">They make best samosa here in Janakpurdham. High quality of sweets and dairy products are available here. One stop for Milk, Yoghurt, sweets, paneer, ghee and many other dairy products.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">S</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Saroj Kumar</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★★</span>
+                                <span>·</span>
+                                <span>3 years ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">Best dairy products in the city. Famous for the great taste of its samosa and rasmalai along with other mouth watering sweets.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">S</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Sanjit Mahato</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★★</span>
+                                <span>·</span>
+                                <span>3 years ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">Good place for dessert. But the price for the taste they offer is a little expensive.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">K</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Krishna Chaudhary</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★</span>
+                                <span>·</span>
+                                <span>3 years ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">Their lassi is just best. 5 star for product quality, 5 star for place. If permitted 6 star for Samosa. 😝✌️🥰</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">L</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Lalu Yadav</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★★</span>
+                                <span>·</span>
+                                <span>3 years ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">Delicious Food and Amazing Seating Place with wide parking area.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">A</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Aditya Raj Soni</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★★</span>
+                                <span>·</span>
+                                <span>A year ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">Good stop while travelling from Janakpur to Jaleshwor or Bhitthamod India. Vegetarian dish and sweets. Better to give a try.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">B</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Bzen Shakya</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★</span>
+                                <span>·</span>
+                                <span>8 months ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">High quality dairy products have made this dairy famous in the area. They make probably the best Samosa and sweets. Wish they maintain their quality forever.</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">R</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Rakhi Yadav</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★★</span>
+                                <span>·</span>
+                                <span>2 years ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="quote-mark">"</div>
+                    <p class="review-text">Good food at good price. Sweet dishes are must try 🤤</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">A</div>
+                        <div class="reviewer-info">
+                            <div class="reviewer-name">Aascis Yadav</div>
+                            <div class="reviewer-meta">
+                                <span class="review-rating">★★★★★</span>
+                                <span>·</span>
+                                <span>2 years ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section class="hours reveal" id="hours">
+        <div class="container">
+            <div class="hours-header">
+                <div class="section-label">Opening Times</div>
+                <h2>Visit Us</h2>
+            </div>
+            <div class="hours-grid">
+                <div class="hours-card">
+                    <div class="hours-icon">🏪</div>
+                    <h3 class="hours-title">Store Hours</h3>
+                    <p class="hours-time">7:00 AM – 8:00 PM</p>
+                    <p class="hours-days">All 7 Days</p>
+                </div>
+                <div class="hours-card">
+                    <div class="hours-icon">🚚</div>
+                    <h3 class="hours-title">Delivery Hours</h3>
+                    <p class="hours-time">9:00 AM – 5:00 PM</p>
+                    <p class="hours-days">Monday – Saturday</p>
+                    <p class="hours-days" style="color: var(--primary-red); margin-top: 0.5rem;">Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact reveal" id="contact">
+        <div class="container">
+            <div class="contact-header">
+                <div class="section-label">Get In Touch</div>
+                <h2>Contact Us</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-buttons">
+                        <a href="tel:+9779815878244" class="contact-btn">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>Call Us</span>
+                        </a>
+                        <a href="https://wa.me/9779815878244" target="_blank" class="contact-btn">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="mailto:nandanidairy220@gmail.com" class="contact-btn">
+                            <!-- ✏️ CHANGE EMAIL HERE (Location 1 of 3) -->
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Email Us</span>
+                        </a>
+                    </div>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Janakpur-Jaleshwor Road, Janakpur 45700, Nepal</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>981-5878244</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fa-solid fa-envelope"></i>
+                            <!-- ✏️ CHANGE EMAIL HERE (Location 2 of 3) -->
+                            <span>nandanidairy220@gmail.com</span>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Open Daily · 7:00 AM – 8:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <div class="success-message" id="successMessage">
+                        Thank you! Your message has been sent successfully.
+                    </div>
+                    <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                        <!-- ✏️ CHANGE EMAIL HERE (Location 3 of 3) -->
+                        <input type="hidden" name="_replyto" value="nandanidairy220@gmail.com">
+                        <input type="hidden" name="_subject" value="New Message from Nandni Dairy Website">
+                        
+                        <div class="form-group">
+                            <label class="form-label">Full Name <span class="required">*</span></label>
+                            <input type="text" name="name" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Contact Number <span class="required">*</span></label>
+                            <input type="tel" name="phone" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" name="email" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Address</label>
+                            <input type="text" name="address" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Message <span class="required">*</span></label>
+                            <textarea name="message" class="form-textarea" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-secondary" style="width: 100%;">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map reveal">
+        <div class="container">
+            <div class="map-grid">
+                <div class="map-info">
+                    <div class="section-label">Find Us</div>
+                    <h2>Our Location</h2>
+                    <p class="map-text">Located on Janakpur-Jaleshwor Road</p>
+                    <a href="https://maps.app.goo.gl/HHQsQgbECx8r5nUz7" target="_blank" class="btn btn-primary">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Get Directions
+                    </a>
+                </div>
+                <div class="map-embed">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3563.2!2d85.9278!3d26.7289!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDQzJzQ0LjAiTiA4NcKwNTUnNDAuMSJF!5e0!3m2!1sen!2snp!4v1234567890" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="https://i.ibb.co/LDcH5Mgx/1773182040344.jpg" alt="Nandni Dairy Logo" class="footer-logo-image">
+                        <span>Nandni Dairy</span>
+                    </div>
+                    <p class="footer-tagline">Pure · Fresh · Authentic</p>
+                    <p class="footer-text">From our farm to your table, we bring you the finest dairy products and traditional sweets made with love and care since 2017.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Popular Products</h3>
+                    <ul class="footer-links">
+                        <li><a href="#products">Paneer Samosa</a></li>
+                        <li><a href="#products">Peda</a></li>
+                        <li><a href="#products">Matka Rasmalai</a></li>
+                        <li><a href="#products">Fresh Ghee</a></li>
+                        <li><a href="#products">Cup Curd</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li>Janakpur-Jaleshwor Road</li>
+                        <li>Janakpur 45700, Nepal</li>
+                        <li>Phone: 981-5878244</li>
+                        <li>Email: nandanidairy220@gmail.com</li>
+                        <li>Hours: 7 AM - 8 PM Daily</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2024 Nandni Dairy Industry. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="tel:+9779815878244" class="social-link">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                    <a href="https://wa.me/9779815878244" target="_blank" class="social-link">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="mailto:nandanidairy220@gmail.com" class="social-link">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                    <a href="https://maps.app.goo.gl/HHQsQgbECx8r5nUz7" target="_blank" class="social-link">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Hamburger Menu Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+        
+        // Close menu when clicking a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Active Nav Link on Scroll
+        const sections = document.querySelectorAll('section[id]');
+        
+        function scrollActive() {
+            const scrollY = window.pageYOffset;
+            
+            sections.forEach(current => {
+                const sectionHeight = current.offsetHeight;
+                const sectionTop = current.offsetTop - 100;
+                const sectionId = current.getAttribute('id');
+                
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    document.querySelector('.nav-links a[href*=' + sectionId + ']').classList.add('active');
+                } else {
+                    document.querySelector('.nav-links a[href*=' + sectionId + ']')?.classList.remove('active');
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', scrollActive);
+
+        // Scroll Reveal Animation
+        function reveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            
+            for (let i = 0; i < reveals.length; i++) {
+                const windowHeight = window.innerHeight;
+                const elementTop = reveals[i].getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add('active');
+                } else {
+                    reveals[i].classList.remove('active');
+                }
+            }
+        }
+        
+        window.addEventListener('scroll', reveal);
+        reveal(); // Initial check
+
+        // Product Filter
+        const filterTabs = document.querySelectorAll('.filter-tab');
+        const productCards = document.querySelectorAll('.product-card');
+        
+        filterTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active class from all tabs
+                filterTabs.forEach(t => t.classList.remove('active'));
+                // Add active class to clicked tab
+                tab.classList.add('active');
+                
+                const filter = tab.getAttribute('data-filter');
+                
+                productCards.forEach(card => {
+                    if (filter === 'all') {
+                        card.classList.remove('hidden');
+                    } else {
+                        if (card.getAttribute('data-category') === filter) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    }
+                });
+            });
+        });
+
+        // Contact Form Handling
+        const contactForm = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+        
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData(contactForm);
+            const formAction = contactForm.getAttribute('action');
+            
+            // Check if Formspree is configured
+            if (formAction.includes('YOUR_FORM_ID')) {
+                // Fallback to mailto
+                const name = formData.get('name');
+                const phone = formData.get('phone');
+                const email = formData.get('email');
+                const address = formData.get('address');
+                const message = formData.get('message');
+                
+                const mailtoLink = `mailto:nandanidairy220@gmail.com?subject=New Message from Nandni Dairy Website&body=Name: ${name}%0D%0APhone: ${phone}%0D%0AEmail: ${email}%0D%0AAddress: ${address}%0D%0A%0D%0AMessage:%0D%0A${message}`;
+                
+                window.location.href = mailtoLink;
+                
+                // Show success message
+                successMessage.classList.add('show');
+                contactForm.reset();
+                
+                setTimeout(() => {
+                    successMessage.classList.remove('show');
+                }, 5000);
+            } else {
+                // Submit to Formspree
+                try {
+                    const response = await fetch(formAction, {
+                        method: 'POST',
+                        body: formData,
+                        headers: {
+                            'Accept': 'application/json'
+                        }
+                    });
+                    
+                    if (response.ok) {
+                        successMessage.classList.add('show');
+                        contactForm.reset();
+                        
+                        setTimeout(() => {
+                            successMessage.classList.remove('show');
+                        }, 5000);
+                    }
+                } catch (error) {
+                    console.error('Form submission error:', error);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
